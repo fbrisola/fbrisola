@@ -82,11 +82,12 @@ section{max-width:1240px;margin:0 auto;padding:92px 40px;border-top:1px solid va
 .mentor-name{font-family:'DM Serif Display',serif;font-size:34px;margin-bottom:8px}.mentor-role{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);letter-spacing:.08em;margin-bottom:26px}
 .badges{display:flex;flex-direction:column;gap:9px}.badge{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);display:flex;gap:10px;align-items:flex-start}.badge:before{content:'→';color:var(--accent)}
 .story{display:flex;flex-direction:column;gap:20px}.story p{font-size:17px;color:var(--muted);line-height:1.8}.story strong{color:var(--text)}.highlight{background:var(--surface);border-left:2px solid var(--accent2);padding:25px 32px;font-family:'DM Serif Display',serif;font-size:25px;line-height:1.35;font-style:italic}
-.pricing-card{background:var(--surface);border:1px solid var(--border2);display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden}
-.pricing-left{padding:54px;border-right:1px solid var(--border)}.pricing-amount{font-family:'DM Serif Display',serif;font-size:42px;line-height:1.2;color:var(--accent);margin-bottom:8px}.pricing-period{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.06em;margin-bottom:22px}
-.founder-price{font-size:15px;color:var(--soft);margin-bottom:32px;line-height:1.6}.founder-price strong{color:var(--text)}
+.pricing-card{background:var(--surface);border:1px solid var(--border2);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.format-grid{grid-template-columns:1fr 1fr}
+.pricing-left,.pricing-right{padding:54px;display:flex;flex-direction:column}.pricing-left{border-right:1px solid var(--border)}.pricing-amount{font-family:'DM Serif Display',serif;font-size:42px;line-height:1.2;color:var(--accent);margin-bottom:8px}.pricing-period{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);letter-spacing:.06em;margin-bottom:22px}
+.pricing-includes{margin-bottom:32px}.pricing-card .btn-cta{margin-top:auto}
 .pricing-includes{display:flex;flex-direction:column;gap:12px}.pricing-item{font-size:15px;color:var(--muted);display:flex;gap:12px;align-items:flex-start}.pricing-item:before{content:'✓';font-family:'JetBrains Mono',monospace;color:var(--accent);font-weight:800}
-.pricing-right{padding:54px;display:flex;flex-direction:column;justify-content:space-between}.urgency-title{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent2);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}.urgency-text{font-family:'DM Serif Display',serif;font-size:31px;line-height:1.25;margin-bottom:14px}.urgency-sub{font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:32px}
+.pricing-card h3{font-family:'DM Serif Display',serif;font-size:28px;margin-bottom:14px}
 .btn-cta{width:100%;font-size:14px;padding:22px 28px}.btn-note{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center;margin-top:12px;letter-spacing:.05em}
 .faq-list{display:grid;grid-template-columns:1fr 1fr;gap:2px}.faq{background:var(--surface);padding:30px}.faq h3{font-family:'DM Serif Display',serif;font-size:23px;margin-bottom:10px}.faq p{font-size:15px;color:var(--muted);line-height:1.65}
 .footer-cta{max-width:1240px;margin:0 auto;text-align:center;padding:100px 40px;border-top:1px solid var(--border)}.footer-cta h2{font-family:'DM Serif Display',serif;font-size:clamp(42px,6vw,76px);line-height:1.08;margin-bottom:24px}.footer-cta p{font-size:18px;color:var(--muted);max-width:610px;margin:0 auto 42px;line-height:1.7}
@@ -108,7 +109,7 @@ footer{max-width:1240px;margin:0 auto;border-top:1px solid var(--border);padding
 <div style="background:var(--surface);border-bottom:1px solid var(--border);padding:28px 40px;text-align:center;max-width:100%;margin:80px 0 0">
   <div style="max-width:1240px;margin:0 auto;font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--accent);letter-spacing:.08em;margin-bottom:12px">⚡ CONTINUAÇÃO DA OFICINA · MATURIFEST 2026</div>
   <h2 style="font-family:'DM Serif Display',serif;font-size:32px;color:var(--text);line-height:1.2;margin-bottom:8px">Você viu o método funcionando ao vivo. Agora é a sua vez, com apoio.</h2>
-  <p style="font-size:16px;color:var(--muted);max-width:680px;margin:0 auto;line-height:1.6">4 sessões, turma fechada. Eu ensino o método, as ferramentas e os fluxos — quem aplica e sai vendendo é você.</p>
+  <p style="font-size:16px;color:var(--muted);max-width:680px;margin:0 auto;line-height:1.6">4 sessões online, em turma ou individuais. Eu ensino o método, as ferramentas e os fluxos — quem aplica e sai vendendo é você.</p>
 </div>
 
 <header class="hero">
@@ -116,7 +117,7 @@ footer{max-width:1240px;margin:0 auto;border-top:1px solid var(--border);padding
     <div class="hero-tag">Mentoria de entrada · Do zero ao primeiro cliente</div>
     <h1>Sua ideia não precisa ser perfeita. <em>Precisa só sair do papel.</em></h1>
     <p class="hero-lead"><strong>Você já pensou em começar um negócio, mas travou</strong> porque achou que IA "não é pra você" — ou que já era tarde demais.</p>
-    <p class="hero-desc">Esta é a versão em profundidade do método que você viu na oficina "IA para Começar um Novo Negócio". Em 4 sessões, com uma turma fechada de pessoas na mesma fase que você, eu ensino o método, as ferramentas e os fluxos — a cada sessão você sai com lição de casa pra aplicar de verdade, e na sessão seguinte a gente discute, ajusta e aprofunda. Sem precisar entender nada de tecnologia antes de começar.</p>
+    <p class="hero-desc">Esta é a versão em profundidade do método que você viu na oficina "IA para Começar um Novo Negócio". Você escolhe entre a mentoria individual e a turma fechada de 8 a 12 pessoas. Em 4 sessões online, eu ensino o método, as ferramentas e os fluxos — a cada sessão você sai com lição de casa pra aplicar de verdade, e na sessão seguinte a gente discute, ajusta e aprofunda. Sem precisar entender nada de tecnologia antes de começar.</p>
     <div class="hero-actions">
       <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20participei%20%28ou%20soube%29%20da%20oficina%20do%20MaturiFest%20e%20quero%20uma%20vaga%20na%20mentoria%20para%20come%C3%A7ar%20meu%20neg%C3%B3cio%20com%20IA." class="btn-primary" target="_blank" rel="noopener">Quero uma vaga →</a>
       <a href="#programa" class="btn-secondary">Ver como funciona</a>
@@ -200,11 +201,10 @@ footer{max-width:1240px;margin:0 auto;border-top:1px solid var(--border);padding
 
 <section id="como-funciona">
   <div class="section-tag">Como funciona</div>
-  <h2 class="section-title">Simples, direto ao ponto, <em>com prazo definido</em>.</h2>
+  <h2 class="section-title">Em turma ou individual, <em>o método é o mesmo.</em></h2>
   <div class="format-grid reveal">
-    <div class="card"><div class="card-kicker">01 / Ao vivo</div><h3>4 sessões online</h3><p>Encontros de 90 minutos, turma de 8 a 12 pessoas na mesma fase que você, com espaço real para perguntas.</p></div>
-    <div class="card"><div class="card-kicker">02 / Gravações</div><h3>Tudo gravado</h3><p>Você pode rever cada encontro quantas vezes precisar — sem pressão de acompanhar tudo ao vivo.</p></div>
-    <div class="card"><div class="card-kicker">03 / Porta aberta</div><h3>As 4 sessões não fecham — elas abrem caminho</h3><p>Você sai com o método, as ferramentas e um plano nas mãos. E se um dia quiser voltar pra aprofundar mais alguma coisa, a porta continua aberta — é só me chamar.</p></div>
+    <div class="card"><div class="card-kicker">01 / Ao vivo</div><h3>4 sessões online</h3><p>Cada encontro dura 90 minutos. Você pode trabalhar sua ideia comigo em sessões individuais ou trocar experiências com uma turma de 8 a 12 pessoas.</p></div>
+    <div class="card"><div class="card-kicker">02 / Na prática</div><h3>Um plano para o seu negócio</h3><p>Entre os encontros, você testa o que aprendeu. Na sessão seguinte, a gente revisa os resultados e ajusta seu plano de ação.</p></div>
   </div>
 </section>
 
@@ -251,34 +251,32 @@ footer{max-width:1240px;margin:0 auto;border-top:1px solid var(--border);padding
 
 <section id="inscricao">
   <div class="section-tag">Investimento</div>
-  <h2 class="section-title">Turma fechada. <em>Começa com uma conversa.</em></h2>
+  <h2 class="section-title">Escolha sua modalidade. <em>Começa com uma conversa.</em></h2>
   <div class="pricing-card reveal">
     <div class="pricing-left">
-      <div class="pricing-amount">R$ 975<br><span style="font-size:22px">por pessoa</span></div>
-      <div class="pricing-period">// Turma de 8 a 12 pessoas</div>
-      <p class="founder-price">Investimento fixo por participante, turma fechada. Antes de confirmar sua vaga, quero entender sua ideia e onde você está — para saber se essa turma faz sentido para você agora.</p>
+      <h3>Mentoria em turma</h3>
+      <div class="pricing-amount">R$ 975</div>
+      <div class="pricing-period">// por pessoa · 8 a 12 participantes</div>
       <div class="pricing-includes">
-        <div class="pricing-item">4 sessões ao vivo de 90 minutos cada</div>
-        <div class="pricing-item">Gravações de todas as sessões</div>
-        <div class="pricing-item">Turma de 8 a 12 pessoas</div>
-        <div class="pricing-item">Lição de casa a cada sessão, com retorno e ajuste na sessão seguinte</div>
+        <div class="pricing-item">4 sessões online de 90 minutos cada</div>
+        <div class="pricing-item">Lição de casa entre os encontros, com revisão na sessão seguinte</div>
         <div class="pricing-item">Plano prático pra seguir depois da 4ª sessão</div>
       </div>
+      <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20tenho%20interesse%20na%20mentoria%20em%20turma%20para%20come%C3%A7ar%20meu%20neg%C3%B3cio%20com%20IA." class="btn-cta" target="_blank" rel="noopener">Quero entrar na turma →</a>
     </div>
     <div class="pricing-right">
-      <div>
-        <div class="urgency-title">⚡ Turma fechada</div>
-        <div class="urgency-text">Poucas vagas. Foco em cada participante.</div>
-        <div class="urgency-sub">A turma é fechada de propósito — para caber acompanhamento de verdade em cada ideia, sem virar palestra.</div>
-        <div class="btn-note" style="text-align:left;margin-top:24px;color:var(--accent)">// Qual é a melhor opção para você?</div>
+      <h3>Mentoria individual</h3>
+      <div class="pricing-amount">R$ 2.500</div>
+      <div class="pricing-period">// sessões exclusivas para você</div>
+      <div class="pricing-includes">
+        <div class="pricing-item">4 sessões online de 90 minutos cada</div>
+        <div class="pricing-item">Lição de casa entre os encontros, com revisão na sessão seguinte</div>
+        <div class="pricing-item">Plano prático pra seguir depois da 4ª sessão</div>
       </div>
-      <div>
-        <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20participei%20%28ou%20soube%29%20da%20oficina%20do%20MaturiFest%20e%20quero%20uma%20vaga%20na%20mentoria%20para%20come%C3%A7ar%20meu%20neg%C3%B3cio%20com%20IA." class="btn-cta" target="_blank" rel="noopener">Quero uma vaga →</a>
-        <div class="btn-note">// Você será respondido pessoalmente</div>
-        <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20vim%20da%20oficina%20do%20MaturiFest%20e%20gostaria%20de%20uma%20conversa%20r%C3%A1pida%20para%20entender%20se%20a%20mentoria%20faz%20sentido%20para%20mim." class="btn-secondary" style="display:block;text-align:center;margin-top:20px;border-bottom:1px solid var(--border2);padding:16px 0">Prefiro conversar antes →</a>
-      </div>
+      <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20tenho%20interesse%20na%20mentoria%20individual%20para%20come%C3%A7ar%20meu%20neg%C3%B3cio%20com%20IA." class="btn-cta" target="_blank" rel="noopener">Quero a individual →</a>
     </div>
   </div>
+  <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20vim%20da%20oficina%20do%20MaturiFest%20e%20gostaria%20de%20uma%20conversa%20r%C3%A1pida%20para%20entender%20se%20a%20mentoria%20faz%20sentido%20para%20mim." class="btn-secondary" style="display:block;text-align:center;margin-top:20px;border-bottom:1px solid var(--border2);padding:16px 0">Prefiro conversar antes →</a>
 </section>
 
 <section id="faq">
@@ -303,12 +301,12 @@ footer{max-width:1240px;margin:0 auto;border-top:1px solid var(--border);padding
       <p>Além dos 90 minutos da sessão, a expectativa é de poucas horas por semana — principalmente para ter conversas reais com pessoas, não para "estudar" sozinho.</p>
     </div>
     <div class="faq">
-      <h3>Por que é em turma, e não individual?</h3>
-      <p>Porque ver outras pessoas na mesma fase, com o mesmo medo inicial, tentando e conseguindo, é parte do método — foi o que funcionou ao vivo na oficina. Mesmo em turma, cada sessão acompanha sua ideia específica, não um conteúdo genérico.</p>
+      <h3>Como escolher entre a mentoria em turma e a individual?</h3>
+      <p>Na turma, você troca experiências com outras pessoas que também estão começando. Na individual, dedicamos todo o tempo à sua ideia. Nas duas modalidades, são 4 sessões online de 90 minutos.</p>
     </div>
     <div class="faq">
       <h3>A mentoria continua depois das 4 sessões?</h3>
-      <p>As 4 sessões foram desenhadas pra te dar o que você precisa: método, ferramentas, um plano pronto. Se na sequência você sentir vontade de ir mais fundo, é só me procurar — vou adorar continuar essa conversa com você.</p>
+      <p>A mentoria termina na quarta sessão. Você sai com as ferramentas e um plano de ação para seguir por conta própria.</p>
     </div>
     <div class="faq">
       <h3>Essa é a mesma mentoria que vi no site do Fernando?</h3>
@@ -323,7 +321,7 @@ footer{max-width:1240px;margin:0 auto;border-top:1px solid var(--border);padding
   <a href="https://wa.me/5511992913413?text=Ol%C3%A1%20Fernando%2C%20minha%20ideia%20n%C3%A3o%20%C3%A9%20perfeita%20ainda%2C%20mas%20eu%20quero%20come%C3%A7ar.%20Pode%20me%20ajudar%3F" class="btn-primary" target="_blank" rel="noopener">Quero uma vaga →</a>
 </div>
 
-<footer><p>© 2026 Fernando Brisola · Mentoria IA para Novos Negócios</p><p>// Continuação da oficina MaturiFest 2026 · Turma fechada</p></footer>
+<footer><p>© 2026 Fernando Brisola · Mentoria IA para Novos Negócios</p><p>// Continuação da oficina MaturiFest 2026 · Em turma ou individual</p></footer>
 <script>
 const reveals=document.querySelectorAll('.reveal');
 const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible')})},{threshold:.12});
